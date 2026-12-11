@@ -4,7 +4,7 @@
 *Xunzi-Pianjin-R1: Learning to Compose Multi-Constraint Classical Chinese Parallel Prose*
 
 > **模型权重（ModelScope）：** [wangxianji/Xunzi-Pianjin-R1](https://www.modelscope.cn/models/wangxianji/Xunzi-Pianjin-R1)  
-> **项目仓库（GitHub）：** 待公开  
+> **项目仓库（GitHub）：** [haoyu1120/Xunzi-Pianjin-R1](https://github.com/haoyu1120/Xunzi-Pianjin-R1)  
 > **基础模型：** Qwen3.8-27B  
 > **研发团队：** 南京农业大学信息管理学院
 
