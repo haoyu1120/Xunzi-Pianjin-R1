@@ -132,7 +132,6 @@ Xunzi-Pianjin-R1 支持在以下维度指定骈文创作要求：
 | Stage 2 | 基于 PianWenReward 的 GRPO 强化学习 | 每题采样 $G=4$ 个候选输出，以 PianWenReward 评分计算组内相对优势，引导模型在训练中学会平衡各项格律要求 |
 | Stage 3 | 推理期迭代式检索核验（Agentic RAG） | 结合典故知识库与《平水韵》查表核验，在推理阶段完成声律与用典的局部精修 |
 
-冷启动 SFT 与 GRPO 均采用 **4-bit NF4 量化＋LoRA**（$r=16, \alpha=32, \mathrm{dropout}=0.05$，`bfloat16`）。SFT 阶段学习率为 $1\times10^{-4}$、有效批大小 16、训练 3 轮（`max_length=2048`）；GRPO 阶段学习率为 $5\times10^{-6}$、有效批大小 4、每阶段训练 1 轮（`max_length=32768`，`max_completion_length=8196`）。
 
 ### 3. 面向声律与用典的迭代式检索增强（Agentic RAG）
 
